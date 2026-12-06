@@ -1,0 +1,59 @@
+{
+  "name": "Pathologic2NextZhorEdition",
+  "prefix": "pathologic2-next-zhor-edition",
+  "version": "1.0.0",
+  "variants": ["", "WeakPC"],
+  "components": [
+    {
+      "name": "pathologic2-dlss",
+      "title": "DLSS",
+      "repo": "https://github.com/edwvee-vibe/pathologic2-dlss.git",
+      "ref": "3fd180469bf0c35c1499232cd7733fec3834dc9d",
+      "zip": "^Pathologic2Dlss-(?<version>\\d+(\\.\\d+)+)\\.zip$"
+    },
+    {
+      "name": "pathologic2-fix-hair-dither",
+      "title": "Hair Dither Fix",
+      "repo": "https://github.com/edwvee-vibe/pathologic2-fix-hair-dither.git",
+      "ref": "4e614bb4a835a61acae61573309ab1eb64d61467",
+      "zip": "^Pathologic2HairDitherFix-BepInEx-(?<version>\\d+(\\.\\d+)+)\\.zip$",
+      "buildArgs": { "Sources": "{mods}\\pathologic2-fix-hair-dither\\backup\\globalgamemanagers.assets.*" }
+    },
+    {
+      "name": "pathologic2-smooth-combat",
+      "title": "Smooth Combat",
+      "repo": "https://github.com/edwvee-vibe/pathologic2-smooth-combat.git",
+      "ref": "09af36e5f7dfda1940367026252cdcd7dafb864e",
+      "zip": "^Pathologic2SmoothCombat-(?<version>\\d+(\\.\\d+)+)\\.zip$"
+    },
+    {
+      "name": "pathologic2-smooth-npc-walking",
+      "title": "Smooth NPC Walking",
+      "repo": "https://github.com/edwvee-vibe/pathologic2-smooth-npc-walking.git",
+      "ref": "c730fca262e043404ab35ce94b431be8110c44c6",
+      "zip": "^Pathologic2SmoothNpcWalking-(?<version>\\d+(\\.\\d+)+)\\.zip$"
+    },
+    {
+      "name": "pathologic2-smooth-stray-animations",
+      "title": "Smooth Stray Animations",
+      "repo": "https://github.com/edwvee-vibe/pathologic2-smooth-stray-animations.git",
+      "ref": "0dc749d2c752fc2fd9b4e2fa6c9f4462aec6e5a7",
+      "zip": "^Pathologic2SmoothStrayAnimations-(?<version>\\d+(\\.\\d+)+)\\.zip$"
+    },
+    {
+      "name": "pathologic2-stutter-reduction",
+      "title": "Stutter Reduction",
+      "repo": "https://github.com/edwvee-vibe/pathologic2-stutter-reduction.git",
+      "ref": "6e644e4876c0c7adb727d4b6aedcbea742a70a9b",
+      "zip": "^Pathologic2StutterReduction-(?<version>\\d+(\\.\\d+)+)\\.zip$",
+      "zipWeakPC": "^Pathologic2StutterReduction-(?<version>\\d+(\\.\\d+)+)-WeakPC\\.zip$"
+    },
+    {
+      "name": "pathologic2-world-tuner",
+      "title": "World Tuner",
+      "repo": "https://github.com/edwvee-vibe/pathologic2-world-tuner.git",
+      "ref": "a4d134927933b79ca1fbad7bfad3ba68b18a9aeb",
+      "zip": "^Pathologic2WorldTuner-(?<version>\\d+(\\.\\d+)+)\\.zip$"
+    }
+  ]
+}
