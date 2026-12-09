@@ -3,7 +3,7 @@
 A pack of mods revealing the game's beauty. It makes the picture more modern and clear without 4K textures or any new
 assets: it only shows what is already in the game the way it could have looked.
 
-The pack has seven [BepInEx](https://github.com/BepInEx/BepInEx) mods. Each of them is also released on its own, and
+The pack has eight [BepInEx](https://github.com/BepInEx/BepInEx) mods. Each of them is also released on its own, and
 its README (linked below) explains in detail what it does and how to set it up. World Tuner does several things, so it
 appears in every section.
 
@@ -17,6 +17,9 @@ appears in every section.
   fog back, draws the town further and loads houses and districts from further away. On installation both are set to
   the **Enhanced** presets; on a powerful PC try **Enough fog** and **Enough far** (**F6** window). The grey filter of
   low stamina is also off by default.
+- **Ambient occlusion** (World Tuner, *Render quality*): the game's SSAO at a higher quality, and a subtle occlusion
+  of its own on NPC skin (faces, hands, bare bodies), which the game's SSAO never reaches, so the characters look less
+  flat. Both on by default.
 - **[Hair Dither Fix](https://github.com/edwvee-vibe/pathologic2-fix-hair-dither)**: makes the crawling checkerboard
   pattern on hair edges much less visible. Best with DLAA.
 
@@ -41,14 +44,17 @@ At a high frame rate this looks like stutter. These mods make them move every fr
   and differ between the [two archives](#two-archives).
 - **World Tuner** fixes two bugs of the game, both on by default: flat-white props in houses (wrong lighting, because
   the game never rebuilds the light probes of the house scenes it loads) and near rain missing over bare ground.
+- **[Georgy Room Lighting](https://github.com/edwvee-vibe/pathologic2-georgy-room-lighting)**: replaces the broken
+  lightmap of Georgy Kain's house in the Horns (big dark and light rectangles on the walls) with one re-baked for the
+  room. Its mode is set in `BepInEx\config\pathologic2.georgyroomlighting.cfg`.
 
 ## Tune it to your taste
 
 The rest of World Tuner's window (**F6**): weather (any of the game's weathers, a lock against the game's scripts, wet
 or dry streets), sky (clouds, day and night light, sun, moon and stars, colours, the town's latitude, longitude and
-date), crowds, lamps, the player's lantern, birds and falling leaves, post-processing filters, screen effects, time of
-day, physics rate, player movement speed, a free camera (**F9**) and tools to compare settings (a hitch monitor and
-route recording, **F11** / **Shift+F11**). Most tabs have presets that can be saved and shared as text files.
+date), render quality (ambient occlusion, shadows, anisotropic filtering), crowds, lamps, the player's lantern, birds
+and falling leaves, post-processing filters, screen effects, time of day, physics rate, player movement speed, a free
+camera (**F9**) and tools to compare settings (a hitch monitor and route recording, **F11** / **Shift+F11**). Most tabs have presets that can be saved and shared as text files.
 
 The on / off keys switch a mod between its fix and the game's own behaviour, so you can compare. The versions of the
 mods in an archive are listed at the end of the README inside it.
@@ -88,7 +94,7 @@ The archives have the same mods and differ only in the settings of Stutter Reduc
 
 ## Game files the pack changes
 
-Five of the mods change the game only in memory. Two of them write into game files at every start of the game, so
+Six of the mods change the game only in memory. Two of them write into game files at every start of the game, so
 their fixes come back after a game update as well:
 
 - **Hair Dither Fix**: `globalgamemanagers.assets` (two hair shaders).

@@ -1,7 +1,7 @@
 {
   "name": "Pathologic2NextZhorEdition",
   "prefix": "pathologic2-next-zhor-edition",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "variants": ["", "WeakPC"],
   "components": [
     {
@@ -18,6 +18,13 @@
       "ref": "4e614bb4a835a61acae61573309ab1eb64d61467",
       "zip": "^Pathologic2HairDitherFix-BepInEx-(?<version>\\d+(\\.\\d+)+)\\.zip$",
       "buildArgs": { "Sources": "{mods}\\pathologic2-fix-hair-dither\\backup\\globalgamemanagers.assets.*" }
+    },
+    {
+      "name": "pathologic2-georgy-room-lighting",
+      "title": "Georgy Room Lighting",
+      "repo": "https://github.com/edwvee-vibe/pathologic2-georgy-room-lighting.git",
+      "ref": "2f692ced248932e28ca7c726d7c5b48d760d37a9",
+      "zip": "^Pathologic2GeorgyRoomLighting-(?<version>\\d+(\\.\\d+)+)\\.zip$"
     },
     {
       "name": "pathologic2-smooth-combat",
@@ -52,7 +59,7 @@
       "name": "pathologic2-world-tuner",
       "title": "World Tuner",
       "repo": "https://github.com/edwvee-vibe/pathologic2-world-tuner.git",
-      "ref": "a4d134927933b79ca1fbad7bfad3ba68b18a9aeb",
+      "ref": "b1b825db21da5bb43d25e1ede1a1402b1389cb33",
       "zip": "^Pathologic2WorldTuner-(?<version>\\d+(\\.\\d+)+)\\.zip$"
     }
   ]
